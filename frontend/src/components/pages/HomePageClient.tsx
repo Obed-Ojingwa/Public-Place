@@ -404,7 +404,11 @@ export default function HomePageClient() {
                 <h3 className="text-2xl font-bold text-slate-900 mb-2">Foundation</h3>
                 <p className="text-slate-600 mb-6">For businesses establishing organic visibility</p>
                 <div className="mb-6">
+<<<<<<< HEAD
                   <span className="text-4xl font-bold text-slate-900">₦149,998</span>
+=======
+                  <span className="text-4xl font-bold text-slate-900">₦150,000</span>
+>>>>>>> origin/main
                   <span className="text-slate-600 ml-2">/month</span>
                 </div>
                 <ul className="space-y-3 mb-8">
@@ -441,7 +445,11 @@ export default function HomePageClient() {
                 <h3 className="text-2xl font-bold text-white mb-2">Growth</h3>
                 <p className="text-blue-100 mb-6">For consistent qualified organic traffic and leads</p>
                 <div className="mb-6">
+<<<<<<< HEAD
                   <span className="text-4xl font-bold text-white">₦299,998</span>
+=======
+                  <span className="text-4xl font-bold text-white">₦300,000</span>
+>>>>>>> origin/main
                   <span className="text-blue-100 ml-2">/month</span>
                 </div>
                 <ul className="space-y-3 mb-8 text-white">
@@ -481,7 +489,11 @@ export default function HomePageClient() {
                 <h3 className="text-2xl font-bold text-slate-900 mb-2">Authority</h3>
                 <p className="text-slate-600 mb-6">For businesses competing aggressively in search</p>
                 <div className="mb-6">
+<<<<<<< HEAD
                   <span className="text-4xl font-bold text-slate-900">₦549,998</span>
+=======
+                  <span className="text-4xl font-bold text-slate-900">₦550,000</span>
+>>>>>>> origin/main
                   <span className="text-slate-600 ml-2">/month</span>
                 </div>
                 <ul className="space-y-3 mb-8">
