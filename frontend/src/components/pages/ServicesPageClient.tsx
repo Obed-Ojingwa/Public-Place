@@ -32,7 +32,7 @@ const services = [
       'SSL/HTTPS configuration',
       'Site architecture optimisation',
     ],
-    price: '$1,500/month',
+    price: '$1,498/month',
     timeline: '4–12 weeks',
   },
   {
@@ -52,7 +52,7 @@ const services = [
       'NAP consistency audit',
       'Review management strategy',
     ],
-    price: '$1,200/month',
+    price: '$1,198/month',
     timeline: '2–8 weeks',
   },
   {
@@ -72,7 +72,7 @@ const services = [
       'Topic clustering',
       'CTA optimisation',
     ],
-    price: '$2,000/month',
+    price: '$1,998/month',
     timeline: 'Ongoing',
   },
   {
@@ -92,7 +92,7 @@ const services = [
       'Core Web Vitals improvement',
       'Detailed speed report',
     ],
-    price: '$1,500/month',
+    price: '$1,498/month',
     timeline: '2–6 weeks',
   },
   {
@@ -112,7 +112,7 @@ const services = [
       'Indexation analysis',
       'Priority action plan',
     ],
-    price: '$497',
+    price: '$498',
     timeline: '2–3 days',
   },
   {
@@ -457,7 +457,7 @@ export default function ServicesClient() {
 //       'SSL/HTTPS configuration',
 //       'Site architecture optimization'
 //     ],
-//     price: '$1,500/month',
+//     price: '$1,498/month',
 //     timeline: '4-12 weeks',
 //     caseStudy: 'See how we improved a SaaS site from 42 to 95 Lighthouse score',
 //   },
@@ -477,7 +477,7 @@ export default function ServicesClient() {
 //       'Local link building',
 //       'NAP consistency audit'
 //     ],
-//     price: '$1,200/month',
+//     price: '$1,198/month',
 //     timeline: '2-8 weeks',
 //     caseStudy: 'Helped a dental practice rank #1 for 8 local keywords',
 //   },
@@ -497,7 +497,7 @@ export default function ServicesClient() {
 //       'Topic clustering',
 //       'CTA optimization'
 //     ],
-//     price: '$2,000/month',
+//     price: '$1,998/month',
 //     timeline: 'Ongoing',
 //     caseStudy: 'Generated 150K organic traffic with 12 optimized posts',
 //   },
@@ -517,7 +517,7 @@ export default function ServicesClient() {
 //       'Server response time reduction',
 //       'Comprehensive speed report'
 //     ],
-//     price: '$1,500/month',
+//     price: '$1,498/month',
 //     timeline: '2-6 weeks',
 //     caseStudy: 'Reduced load time from 4.2s to 1.1s, improving conversions 23%',
 //   },
@@ -537,7 +537,7 @@ export default function ServicesClient() {
 //       'Indexation analysis',
 //       'Priority action plan'
 //     ],
-//     price: '$497',
+//     price: '$498',
 //     timeline: '2-3 days',
 //     caseStudy: 'Identified $50K+ opportunity with single audit',
 //   },
